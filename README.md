@@ -6,13 +6,7 @@ demonstrates the modern Android auth surface end-to-end: email/password,
 Google Sign-In via the **Credential Manager API**, biometric unlock, and JWT
 management with transparent auto-refresh.
 
-> Screenshots are placeholders — drop your captures into `docs/screenshots/`.
 
-| Login | Register | Biometric | Profile |
-| :---: | :------: | :-------: | :-----: |
-| ![Login](docs/screenshots/login.png) | ![Register](docs/screenshots/register.png) | ![Biometric](docs/screenshots/biometric.png) | ![Profile](docs/screenshots/profile.png) |
-
----
 
 ## Features
 
