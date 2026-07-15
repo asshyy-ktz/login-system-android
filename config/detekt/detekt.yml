@@ -1,0 +1,30 @@
+build:
+  maxIssues: 0
+  excludeCorrectable: false
+
+complexity:
+  LongMethod:
+    threshold: 80
+  LongParameterList:
+    functionThreshold: 8
+    constructorThreshold: 10
+  TooManyFunctions:
+    active: false
+
+style:
+  MagicNumber:
+    active: false
+  ReturnCount:
+    max: 4
+  MaxLineLength:
+    maxLineLength: 160
+  UnusedPrivateMember:
+    active: true
+
+naming:
+  FunctionNaming:
+    # Compose @Composable functions are PascalCase.
+    ignoreAnnotated: ['Composable']
+
+comments:
+  active: false

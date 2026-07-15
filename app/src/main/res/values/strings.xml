@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Login System</string>
+
+    <!-- Common -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="name">Name</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="login_button">Sign in</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="no_account_prompt">Don\'t have an account?</string>
+    <string name="sign_up">Sign up</string>
+
+    <!-- Register -->
+    <string name="register_title">Create account</string>
+    <string name="register_subtitle">Sign up to get started</string>
+    <string name="register_button">Create account</string>
+    <string name="have_account_prompt">Already have an account?</string>
+    <string name="sign_in">Sign in</string>
+
+    <!-- Forgot / reset -->
+    <string name="forgot_title">Reset your password</string>
+    <string name="forgot_subtitle">Enter your email and we\'ll send a reset link.</string>
+    <string name="send_reset_link">Send reset link</string>
+    <string name="check_email_title">Check your email</string>
+    <string name="check_email_subtitle">We\'ve sent a password reset link to %1$s.</string>
+    <string name="reset_title">Set a new password</string>
+    <string name="reset_button">Update password</string>
+    <string name="reset_success">Your password has been updated. Please sign in.</string>
+
+    <!-- Validation -->
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_email_empty">Email is required</string>
+    <string name="error_password_short">Password must be at least 8 characters</string>
+    <string name="error_password_empty">Password is required</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_name_empty">Name is required</string>
+
+    <!-- Biometric -->
+    <string name="biometric_title">Unlock Login System</string>
+    <string name="biometric_subtitle">Confirm your identity to continue</string>
+    <string name="biometric_negative">Use password</string>
+    <string name="enable_biometric">Enable biometric unlock</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_title_1">Secure by default</string>
+    <string name="onboarding_body_1">Your tokens are encrypted on-device and refreshed automatically.</string>
+    <string name="onboarding_title_2">Sign in your way</string>
+    <string name="onboarding_body_2">Email, Google, or biometrics — whatever is fastest for you.</string>
+    <string name="onboarding_title_3">Stay in control</string>
+    <string name="onboarding_body_3">Manage your profile and security from one place.</string>
+
+    <!-- Profile / home -->
+    <string name="home_title">Home</string>
+    <string name="home_welcome">Signed in as %1$s</string>
+    <string name="profile_title">Profile</string>
+    <string name="settings_title">Settings</string>
+    <string name="save">Save</string>
+    <string name="change_avatar">Change photo</string>
+    <string name="change_password">Change password</string>
+    <string name="logout">Log out</string>
+    <string name="delete_account">Delete account</string>
+    <string name="delete_account_confirm">This permanently deletes your account. This cannot be undone.</string>
+    <string name="dark_theme">Dark theme</string>
+
+    <!-- Generic errors -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No connection. Check your network and retry.</string>
+</resources>

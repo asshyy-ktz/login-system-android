@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple padlock glyph centered in the adaptive-icon safe zone. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,34c-7.2,0 -13,5.8 -13,13v6h-4c-2.2,0 -4,1.8 -4,4v18c0,2.2 1.8,4 4,4h34c2.2,0 4,-1.8 4,-4V57c0,-2.2 -1.8,-4 -4,-4h-4v-6C67,39.8 61.2,34 54,34zM47,53v-6c0,-3.9 3.1,-7 7,-7s7,3.1 7,7v6H47z" />
+</vector>
